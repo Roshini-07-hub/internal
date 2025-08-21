@@ -1,5 +1,5 @@
 const homelist=(req,res)=>{
-    res.render('index',{title:'Roshini Rao'});
+    res.render('index',{title:'Roshini'});
 }
 const locationInfo=(req,res)=>{
     res.render('index',{title:'Location Info'});
